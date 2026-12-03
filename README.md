@@ -1,4 +1,4 @@
-# AuthSense 2.0
+# AuthSense 
 
 AI-assisted continuous authentication using keystroke dynamics. This is an
 incremental upgrade of the existing Flask/SQLite/JavaScript application, retaining
